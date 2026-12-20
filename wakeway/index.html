@@ -17,7 +17,7 @@
 
 <section id="fr">
 <h1>Politique de confidentialité de Wakeway</h1>
-<p class="muted">Dernière mise à jour : 10 décembre 2026</p>
+<p class="muted">Dernière mise à jour : 20 décembre 2026</p>
 
 <p>Wakeway (package <code>com.qurtuba.smartexit</code>) est un réveil pour Android, publié par qurtuba. Cette page explique quelles données l'application utilise, où elles restent et ce qui est partagé.</p>
 
@@ -35,6 +35,9 @@
   <li><strong>Caméra</strong> : la caméra frontale peut être utilisée pendant la sonnerie pour vérifier que vos yeux sont ouverts et reconnaître votre lieu de réveil ; la caméra arrière sert quand vous apprenez un lieu à l'application. Les images sont analysées en mémoire, sur le téléphone, puis effacées : elles ne sont jamais enregistrées ni envoyées. Seuls des vecteurs numériques décrivant vos lieux appris sont conservés ; on ne peut pas reconstruire une image à partir d'eux.</li>
   <li><strong>Micro</strong> (facultatif) : si vous enregistrez un message vocal pour une alarme, il est stocké dans l'application et rejoué pendant la sonnerie. Il n'est jamais envoyé.</li>
   <li><strong>Capteurs</strong> (lumière, mouvement) : lus pendant la sonnerie pour détecter le réveil, traités sur le téléphone.</li>
+  <li><strong>Heures d'allumage et d'extinction de l'écran</strong> (facultatif, « Accès à l'utilisation ») : après un réveil, l'application lit les heures où l'écran s'est allumé et éteint dans les 12 heures précédentes, pour estimer l'heure à laquelle vous avez posé le téléphone. Elle ne lit pas quelles applications vous utilisez. Seuls l'heure estimée, l'heure de l'alarme et la durée du réveil sont conservés (60 nuits au plus), sur le téléphone.</li>
+  <li><strong>Position</strong> (facultatif, « Ma position » pour les alarmes au lever du soleil ou au Fajr) : une position approximative, arrondie à environ 1 km, mesurée quand vous touchez « Ma position », puis mise à jour à chaque ouverture de l'application, quand le téléphone se déplace d'environ 1 km pendant que l'application est affichée, et à chaque réveil, seulement si vous avez une alarme au lever du soleil ou au Fajr. Elle reste sur le téléphone et sert seulement à calculer l'heure du lever du soleil et du Fajr. L'application ne la suit pas en arrière-plan et ne l'envoie pas.</li>
+  <li><strong>Agenda</strong> (facultatif, « Selon mon agenda ») : l'application lit l'heure de début et le titre des rendez-vous de l'agenda du téléphone dans les heures qui précèdent une alarme, pour l'avancer si besoin. Le titre n'est affiché que dans la notification qui vous prévient. Rien n'est copié ni envoyé ; seule l'heure avancée de l'alarme est enregistrée.</li>
 </ul>
 <p>La sauvegarde Android des données de l'application est désactivée : ces données ne sont pas copiées dans votre compte Google.</p>
 
@@ -49,6 +52,9 @@
 <h2>Autorisations demandées</h2>
 <ul>
   <li><strong>Caméra</strong> et <strong>micro</strong> : uniquement pour les fonctions décrites ci-dessus, et seulement si vous les accordez.</li>
+  <li><strong>Accès à l'utilisation</strong> (facultatif, accordé dans les réglages d'Android) : uniquement pour les heures d'allumage et d'extinction de l'écran décrites ci-dessus.</li>
+  <li><strong>Localisation approximative</strong> (facultatif, demandée quand vous touchez « Ma position ») : uniquement pour les mesures décrites ci-dessus, faites pendant que l'application est affichée.</li>
+  <li><strong>Agenda</strong> (facultatif, demandé quand vous activez « Selon mon agenda » sur une alarme) : uniquement pour lire l'heure et le titre des rendez-vous du matin décrits ci-dessus.</li>
   <li><strong>Notifications, alarmes exactes, écran plein écran, démarrage au boot, service au premier plan, vibration</strong> : pour que l'alarme sonne à l'heure, même téléphone verrouillé ou redémarré.</li>
   <li><strong>Internet</strong> : uniquement pour la publicité et Google Play.</li>
 </ul>
@@ -73,7 +79,7 @@
 
 <section id="en" lang="en">
 <h1>Wakeway privacy policy</h1>
-<p class="muted">Last updated: December 10, 2026</p>
+<p class="muted">Last updated: December 20, 2026</p>
 
 <p>Wakeway (package <code>com.qurtuba.smartexit</code>) is an Android alarm clock published by qurtuba. This page explains what data the app uses, where it stays and what is shared.</p>
 
@@ -91,6 +97,9 @@
   <li><strong>Camera</strong>: the front camera may be used while the alarm rings to check that your eyes are open and to recognise your wake-up place; the rear camera is used when you teach the app a place. Images are analysed in memory, on the phone, then discarded: they are never saved or sent. Only numeric vectors describing your taught places are kept; no image can be rebuilt from them.</li>
   <li><strong>Microphone</strong> (optional): if you record a voice message for an alarm, it is stored in the app and played while the alarm rings. It is never sent.</li>
   <li><strong>Sensors</strong> (light, motion): read while the alarm rings to detect that you are awake, processed on the phone.</li>
+  <li><strong>Screen on and off times</strong> (optional, "Usage access"): after a wake-up, the app reads when the screen turned on and off in the 12 hours before, to estimate when you put the phone down. It does not read which apps you use. Only the estimated time, the alarm time and how long the wake-up took are kept (60 nights at most), on the phone.</li>
+  <li><strong>Location</strong> (optional, "My location" for sunrise or Fajr alarms): an approximate position, rounded to about 1 km, measured when you tap "My location", then updated each time you open the app, when the phone moves about 1 km while the app is on screen, and at each wake-up, only if you have a sunrise or Fajr alarm. It stays on the phone and is only used to compute the sunrise and Fajr times. The app does not track it in the background and does not send it.</li>
+  <li><strong>Calendar</strong> (optional, "From my calendar"): the app reads the start time and title of the events in the phone's calendar in the hours before an alarm, to move it earlier if needed. The title is only shown in the notification that tells you. Nothing is copied or sent; only the alarm's new time is saved.</li>
 </ul>
 <p>Android backup of the app's data is turned off: this data is not copied to your Google account.</p>
 
@@ -105,6 +114,9 @@
 <h2>Permissions</h2>
 <ul>
   <li><strong>Camera</strong> and <strong>microphone</strong>: only for the features above, and only if you grant them.</li>
+  <li><strong>Usage access</strong> (optional, granted in Android's settings): only for the screen on and off times described above.</li>
+  <li><strong>Approximate location</strong> (optional, asked when you tap "My location"): only for the measurements described above, taken while the app is on screen.</li>
+  <li><strong>Calendar</strong> (optional, asked when you turn on "From my calendar" for an alarm): only to read the time and title of the morning events described above.</li>
   <li><strong>Notifications, exact alarms, full-screen alarm, start at boot, foreground service, vibration</strong>: so the alarm rings on time, even when the phone is locked or restarted.</li>
   <li><strong>Internet</strong>: only for ads and Google Play.</li>
 </ul>
